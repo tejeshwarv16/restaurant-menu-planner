@@ -1,0 +1,11 @@
+# Lets AI agents (Claude Code via .mcp.json) inspect the LOCAL dev database, read-only.
+# Never point this at production.
+[[sources]]
+id = "dev"
+dsn = "postgres://postgres:postgres@localhost:5432/postgres?sslmode=disable"
+
+[[tools]]
+name = "execute_sql"
+source = "dev"
+readonly = true
+max_rows = 500

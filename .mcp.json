@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postgres": {
+      "command": "npx",
+      "args": ["-y", "@bytebase/dbhub@2.1.0", "--transport", "stdio", "--config", "dbhub.toml"]
+    }
+  }
+}
